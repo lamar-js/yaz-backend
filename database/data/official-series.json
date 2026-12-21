@@ -1,0 +1,244 @@
+{
+  "_about": "Series their rights holders publish free on YouTube. Yaz plays them through YouTube's embedded player; nothing is downloaded. Checked 2026-12-22: every video public and embeddable, Turkish original audio. arabic_subtitles = the full episode has an Arabic caption track. A series whose full episodes air only on TV lists just its official promos (trailer_video_id, one per episode) with air_date and no youtube_video_id; with auto_promos, `php artisan promos:sync` (hourly) adds each new episode with its first promo from the broadcaster's official promo playlist feed. `en` holds each series' English text for the site's English version.",
+  "series": [
+    {
+      "title": "يونس أمره: رحلة الصوفي",
+      "source": {
+        "channel": "tabii watch (TRT)",
+        "url": "https://www.youtube.com/@tabii",
+        "playlist": "https://www.youtube.com/playlist?list=PLDoK5CcjJZA4N2FB9G5LCzyklHwzx5GLl"
+      },
+      "category": {
+        "slug": "history",
+        "name": "تاريخي",
+        "en": "Historical"
+      },
+      "description": "بعد أن يُنهي يونس تعليمه وينال إجازته، يُعيَّن قاضياً على نالّي خان. وفي طريقه إلى منصبه يلتقي بالمتصوّف تابدوك أمره، لقاءٌ يفتح أمامه عوالم ستغيّره إلى الأبد، وتجعل منه أحد أبرز أعلام الفلسفة والتصوّف.",
+      "en": {
+        "title": "Yunus Emre: The Sufi's Journey",
+        "description": "After finishing his studies and earning his license, Yunus is appointed judge of Nallıhan. On his way there he meets the Sufi Taptuk Emre — an encounter that opens worlds that will change him forever and make him one of the great figures of philosophy and Sufism.",
+        "cast": "Yusuf Gökhan Atalay, Payidar Tüfekçioğlu, Baran Akbulut, Seda Tosun",
+        "director": "Kamil Aydın, Emre Konuk",
+        "language": "Turkish — Arabic subtitles",
+        "tags": [
+          "Sufism",
+          "Biography",
+          "Anatolia"
+        ]
+      },
+      "poster": "https://i.ytimg.com/vi/G3204i-VlQ4/maxres1.jpg",
+      "backdrop": "https://i.ytimg.com/vi/PMSYcrpJW8k/maxres2.jpg",
+      "year": 2015,
+      "status": "completed",
+      "cast": "Yusuf Gökhan Atalay، Payidar Tüfekçioğlu، Baran Akbulut، Seda Tosun",
+      "director": "Kamil Aydın، Emre Konuk",
+      "language": "التركية — مترجم للعربية",
+      "tags": [
+        "تصوّف",
+        "سيرة",
+        "الأناضول"
+      ],
+      "is_featured": true,
+      "episodes": [
+        {
+          "number": 1,
+          "youtube_video_id": "fymabz10H6Y",
+          "duration_minutes": 57,
+          "arabic_subtitles": true
+        },
+        {
+          "number": 2,
+          "youtube_video_id": "OAqECw6d9Hs",
+          "duration_minutes": 46,
+          "arabic_subtitles": true
+        },
+        {
+          "number": 3,
+          "youtube_video_id": "S3OSPCRXpi8",
+          "duration_minutes": 47,
+          "arabic_subtitles": true
+        },
+        {
+          "number": 4,
+          "youtube_video_id": "wloCnOnSnpw",
+          "duration_minutes": 48,
+          "arabic_subtitles": true
+        },
+        {
+          "number": 5,
+          "youtube_video_id": "vRIN332qWn0",
+          "duration_minutes": 46,
+          "arabic_subtitles": true
+        },
+        {
+          "number": 6,
+          "youtube_video_id": "e-8Qo2vhj5g",
+          "duration_minutes": 48,
+          "arabic_subtitles": false
+        },
+        {
+          "number": 7,
+          "youtube_video_id": "Xi7vkjpYAo4",
+          "duration_minutes": 49,
+          "arabic_subtitles": true
+        },
+        {
+          "number": 8,
+          "youtube_video_id": "DRG8HLuwj9U",
+          "duration_minutes": 47,
+          "arabic_subtitles": true
+        },
+        {
+          "number": 9,
+          "youtube_video_id": "4Hub0vp9L4c",
+          "duration_minutes": 49,
+          "arabic_subtitles": true
+        },
+        {
+          "number": 10,
+          "youtube_video_id": "PMSYcrpJW8k",
+          "duration_minutes": 51,
+          "arabic_subtitles": true
+        },
+        {
+          "number": 11,
+          "youtube_video_id": "qEmvzBMhNVg",
+          "duration_minutes": 48,
+          "arabic_subtitles": true
+        },
+        {
+          "number": 12,
+          "youtube_video_id": "G3204i-VlQ4",
+          "duration_minutes": 46,
+          "arabic_subtitles": true
+        },
+        {
+          "number": 13,
+          "youtube_video_id": "AMkzxOarc1s",
+          "duration_minutes": 46,
+          "arabic_subtitles": true
+        },
+        {
+          "number": 14,
+          "youtube_video_id": "RgfuSKFDW3Y",
+          "duration_minutes": 48,
+          "arabic_subtitles": true
+        },
+        {
+          "number": 15,
+          "youtube_video_id": "ia4NfRSqwis",
+          "duration_minutes": 50,
+          "arabic_subtitles": true
+        },
+        {
+          "number": 16,
+          "youtube_video_id": "Kc3ezgXDxWw",
+          "duration_minutes": 45,
+          "arabic_subtitles": true
+        },
+        {
+          "number": 17,
+          "youtube_video_id": "R69eZkAjyb8",
+          "duration_minutes": 45,
+          "arabic_subtitles": true
+        },
+        {
+          "number": 18,
+          "youtube_video_id": "z9hPxNAZOxM",
+          "duration_minutes": 46,
+          "arabic_subtitles": true
+        },
+        {
+          "number": 19,
+          "youtube_video_id": "vRQkdolWoEY",
+          "duration_minutes": 45,
+          "arabic_subtitles": true
+        },
+        {
+          "number": 20,
+          "youtube_video_id": "ogz98aQFgkg",
+          "duration_minutes": 49,
+          "arabic_subtitles": true
+        },
+        {
+          "number": 21,
+          "youtube_video_id": "dE_yvwK3kao",
+          "duration_minutes": 45,
+          "arabic_subtitles": true
+        }
+      ]
+    },
+    {
+      "title": "صيف جاف",
+      "source": {
+        "channel": "Kanal D",
+        "url": "https://www.youtube.com/@kanald",
+        "note": "Full episodes air on Kanal D (Tuesdays 20:00 Turkey time) and are not on YouTube; only the official promos are used. Producer: Ay Yapım."
+      },
+      "auto_promos": {
+        "playlist_id": "PLQaWKcWXUi9M",
+        "playlist": "Susuz Yaz Fragmanlar (Kanal D)",
+        "channel_id": "UCFoe1tg8MuHjRzmqXtV816A",
+        "title_pattern": "^Susuz Yaz (\\d+)\\. Bölüm (?:(\\d+)\\. )?Fragman",
+        "airs": {
+          "weekday": "tuesday",
+          "time": "20:00",
+          "timezone": "Europe/Istanbul"
+        }
+      },
+      "category": {
+        "slug": "drama",
+        "name": "دراما",
+        "en": "Drama"
+      },
+      "description": "في أضنة سبعينيات القرن الماضي، يشتعل الخلاف على الماء والأرض بين الشقيقين عثمان وحسن، ويزيده حبُّهما لبهار اشتعالاً. مقتبس عن قصة الكاتب التركي نجاتي جومالي.",
+      "en": {
+        "title": "Dry Summer",
+        "description": "In 1970s Adana, a feud over water and land flares up between the brothers Osman and Hasan, and their love for Bahar only fuels it. Based on the story by Turkish writer Necati Cumalı.",
+        "cast": "Mert Ramazan Demir, Lizge Cömert, Batuhan Bozkurt Yüzgüleç, Şebnem Bozoklu",
+        "director": "Yusuf Pirhasan, Mehmet Can Bindal",
+        "language": "Turkish — no Arabic subtitles",
+        "tags": [
+          "Adana",
+          "Brothers at odds",
+          "1970s"
+        ]
+      },
+      "poster": "https://i.ytimg.com/vi/QZrnKu_ddd8/maxres2.jpg",
+      "backdrop": "https://i.ytimg.com/vi/QZrnKu_ddd8/maxres3.jpg",
+      "year": 2026,
+      "status": "ongoing",
+      "cast": "Mert Ramazan Demir، Lizge Cömert، Batuhan Bozkurt Yüzgüleç، Şebnem Bozoklu",
+      "director": "Yusuf Pirhasan، Mehmet Can Bindal",
+      "language": "التركية — بدون ترجمة عربية",
+      "tags": [
+        "أضنة",
+        "صراع الإخوة",
+        "السبعينيات"
+      ],
+      "episodes": [
+        {
+          "number": 1,
+          "trailer_video_id": "QZrnKu_ddd8",
+          "air_date": "2026-12-01T20:00:00+03:00",
+          "duration_minutes": 131
+        },
+        {
+          "number": 2,
+          "trailer_video_id": "FXhRYBzGyE0",
+          "air_date": "2026-12-08T20:00:00+03:00"
+        },
+        {
+          "number": 3,
+          "trailer_video_id": "QqOO5FJBnuw",
+          "air_date": "2026-12-15T20:00:00+03:00"
+        },
+        {
+          "number": 4,
+          "trailer_video_id": "QS80Wgcyosc",
+          "air_date": "2026-12-22T20:00:00+03:00"
+        }
+      ]
+    }
+  ]
+}
