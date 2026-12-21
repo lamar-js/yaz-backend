@@ -39,7 +39,7 @@ class Series extends Model
 
     public function episodes(): HasMany
     {
-        return $this->hasMany(Episode::class)->orderBy('season_number')->orderBy('episode_number');
+        return $this->hasMany(Episode::class)->orderBy('season_number')->orderBy('episode_number')->orderBy('part');
     }
 
     /**
@@ -50,7 +50,8 @@ class Series extends Model
     protected function withListingData(Builder $query): void
     {
         $query->with('category')
-            ->withCount('episodes')
+            // A lesson uploaded in parts counts once (its part 1).
+            ->withCount(['episodes' => fn ($q) => $q->where('part', '<=', 1)])
             ->withMax('episodes as seasons_count', 'season_number')
             ->withMin(['episodes as next_air_date' => fn ($q) => $q->upcoming()], 'air_date')
             ->withMax(['episodes as last_episode_at' => fn ($q) => $q->released()->whereNotNull('youtube_video_id')], 'air_date');

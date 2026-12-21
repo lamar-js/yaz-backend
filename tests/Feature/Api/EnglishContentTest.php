@@ -136,12 +136,14 @@ class EnglishContentTest extends TestCase
     {
         $this->seed([ContentSeeder::class, OfficialSeriesSeeder::class]);
 
-        $this->assertSame('Drama', Category::where('slug', 'drama')->value('translations')['en']['name']);
-        $this->assertSame('Crime & Thriller', Category::where('slug', 'thriller-crime')->value('translations')['en']['name']);
+        $this->assertSame('Seerah', Category::where('slug', 'seerah')->value('translations')['en']['name']);
 
-        $series = Series::where('title', 'صيف جاف')->firstOrFail();
-        $this->assertSame('Dry Summer', $series->translations['en']['title']);
+        $series = Series::where('title', 'السيرة النبوية')->firstOrFail();
+        $this->assertSame("The Prophet's Seerah", $series->translations['en']['title']);
         $this->assertNotEmpty($series->translations['en']['description']);
+        foreach ($series->episodes as $lesson) {
+            $this->assertNotEmpty($lesson->translations['en']['title'] ?? null, "Lesson {$lesson->episode_number} has no English title");
+        }
         foreach (Series::all() as $each) {
             $this->assertNotEmpty($each->translations['en']['title'] ?? null, "{$each->title} has no English title");
         }

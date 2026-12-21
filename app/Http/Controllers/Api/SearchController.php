@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Http\Resources\EpisodeResource;
 use App\Http\Resources\MovieResource;
 use App\Http\Resources\SeriesResource;
+use App\Models\Episode;
 use App\Models\Movie;
 use App\Models\Series;
 use App\Support\EpisodePromos;
@@ -13,7 +14,8 @@ use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 
 /**
- * Title search across series, movies and episode promos (by their series' title).
+ * Title search across series, movies, episode promos (by their series' title) and released episodes
+ * (by their own title, such as a lesson's topic).
  */
 class SearchController extends Controller
 {
@@ -33,6 +35,11 @@ class SearchController extends Controller
             ),
             'promos' => EpisodeResource::collection(
                 EpisodePromos::latestPerSeries(titleLike: $like, limit: self::PER_TYPE)
+            ),
+            'episodes' => EpisodeResource::collection(
+                Episode::query()->with('series')->released()->whereNotNull('youtube_video_id')->titleLike($like)
+                    ->orderBy('series_id')->orderBy('season_number')->orderBy('episode_number')->orderBy('part')
+                    ->limit(self::PER_TYPE)->get()
             ),
         ]]);
     }

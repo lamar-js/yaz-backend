@@ -13,7 +13,7 @@ return [
     |
     */
 
-    'name' => env('APP_NAME', 'Laravel'),
+    'name' => env('APP_NAME', 'Siraj'),
 
     /*
     |--------------------------------------------------------------------------
@@ -59,7 +59,7 @@ return [
     | Web App URL
     |--------------------------------------------------------------------------
     |
-    | The Yaz web app (React). Links in emails, such as password resets, open there.
+    | The Siraj web app (React). Links in emails, such as password resets, open there.
     |
     */
 

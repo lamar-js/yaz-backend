@@ -1,0 +1,77 @@
+{
+    "_about": "Test fixture: the «صيف جاف» entry the promo sync tests run against (it was in official-series.json until 2026-12-22).",
+    "series": [
+        {
+            "title": "صيف جاف",
+            "source": {
+                "channel": "Kanal D",
+                "url": "https://www.youtube.com/@kanald",
+                "note": "Full episodes air on Kanal D (Tuesdays 20:00 Turkey time) and are not on YouTube; only the official promos are used. Producer: Ay Yapım."
+            },
+            "auto_promos": {
+                "playlist_id": "PLQaWKcWXUi9M",
+                "playlist": "Susuz Yaz Fragmanlar (Kanal D)",
+                "channel_id": "UCFoe1tg8MuHjRzmqXtV816A",
+                "title_pattern": "^Susuz Yaz (\\d+)\\. Bölüm (?:(\\d+)\\. )?Fragman",
+                "airs": {
+                    "weekday": "tuesday",
+                    "time": "20:00",
+                    "timezone": "Europe/Istanbul"
+                }
+            },
+            "category": {
+                "slug": "drama",
+                "name": "دراما",
+                "en": "Drama"
+            },
+            "description": "في أضنة سبعينيات القرن الماضي، يشتعل الخلاف على الماء والأرض بين الشقيقين عثمان وحسن، ويزيده حبُّهما لبهار اشتعالاً. مقتبس عن قصة الكاتب التركي نجاتي جومالي.",
+            "en": {
+                "title": "Dry Summer",
+                "description": "In 1970s Adana, a feud over water and land flares up between the brothers Osman and Hasan, and their love for Bahar only fuels it. Based on the story by Turkish writer Necati Cumalı.",
+                "cast": "Mert Ramazan Demir, Lizge Cömert, Batuhan Bozkurt Yüzgüleç, Şebnem Bozoklu",
+                "director": "Yusuf Pirhasan, Mehmet Can Bindal",
+                "language": "Turkish — no Arabic subtitles",
+                "tags": [
+                    "Adana",
+                    "Brothers at odds",
+                    "1970s"
+                ]
+            },
+            "poster": "https://i.ytimg.com/vi/QZrnKu_ddd8/maxres2.jpg",
+            "backdrop": "https://i.ytimg.com/vi/QZrnKu_ddd8/maxres3.jpg",
+            "year": 2026,
+            "status": "ongoing",
+            "cast": "Mert Ramazan Demir، Lizge Cömert، Batuhan Bozkurt Yüzgüleç، Şebnem Bozoklu",
+            "director": "Yusuf Pirhasan، Mehmet Can Bindal",
+            "language": "التركية — بدون ترجمة عربية",
+            "tags": [
+                "أضنة",
+                "صراع الإخوة",
+                "السبعينيات"
+            ],
+            "episodes": [
+                {
+                    "number": 1,
+                    "trailer_video_id": "QZrnKu_ddd8",
+                    "air_date": "2026-12-01T20:00:00+03:00",
+                    "duration_minutes": 131
+                },
+                {
+                    "number": 2,
+                    "trailer_video_id": "FXhRYBzGyE0",
+                    "air_date": "2026-12-08T20:00:00+03:00"
+                },
+                {
+                    "number": 3,
+                    "trailer_video_id": "QqOO5FJBnuw",
+                    "air_date": "2026-12-15T20:00:00+03:00"
+                },
+                {
+                    "number": 4,
+                    "trailer_video_id": "QS80Wgcyosc",
+                    "air_date": "2026-12-22T20:00:00+03:00"
+                }
+            ]
+        }
+    ]
+}

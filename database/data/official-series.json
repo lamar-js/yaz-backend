@@ -1,244 +1,231 @@
 {
-  "_about": "Series their rights holders publish free on YouTube. Yaz plays them through YouTube's embedded player; nothing is downloaded. Checked 2026-12-22: every video public and embeddable, Turkish original audio. arabic_subtitles = the full episode has an Arabic caption track. A series whose full episodes air only on TV lists just its official promos (trailer_video_id, one per episode) with air_date and no youtube_video_id; with auto_promos, `php artisan promos:sync` (hourly) adds each new episode with its first promo from the broadcaster's official promo playlist feed. `en` holds each series' English text for the site's English version.",
-  "series": [
-    {
-      "title": "يونس أمره: رحلة الصوفي",
-      "source": {
-        "channel": "tabii watch (TRT)",
-        "url": "https://www.youtube.com/@tabii",
-        "playlist": "https://www.youtube.com/playlist?list=PLDoK5CcjJZA4N2FB9G5LCzyklHwzx5GLl"
-      },
-      "category": {
-        "slug": "history",
-        "name": "تاريخي",
-        "en": "Historical"
-      },
-      "description": "بعد أن يُنهي يونس تعليمه وينال إجازته، يُعيَّن قاضياً على نالّي خان. وفي طريقه إلى منصبه يلتقي بالمتصوّف تابدوك أمره، لقاءٌ يفتح أمامه عوالم ستغيّره إلى الأبد، وتجعل منه أحد أبرز أعلام الفلسفة والتصوّف.",
-      "en": {
-        "title": "Yunus Emre: The Sufi's Journey",
-        "description": "After finishing his studies and earning his license, Yunus is appointed judge of Nallıhan. On his way there he meets the Sufi Taptuk Emre — an encounter that opens worlds that will change him forever and make him one of the great figures of philosophy and Sufism.",
-        "cast": "Yusuf Gökhan Atalay, Payidar Tüfekçioğlu, Baran Akbulut, Seda Tosun",
-        "director": "Kamil Aydın, Emre Konuk",
-        "language": "Turkish — Arabic subtitles",
-        "tags": [
-          "Sufism",
-          "Biography",
-          "Anatolia"
-        ]
-      },
-      "poster": "https://i.ytimg.com/vi/G3204i-VlQ4/maxres1.jpg",
-      "backdrop": "https://i.ytimg.com/vi/PMSYcrpJW8k/maxres2.jpg",
-      "year": 2015,
-      "status": "completed",
-      "cast": "Yusuf Gökhan Atalay، Payidar Tüfekçioğlu، Baran Akbulut، Seda Tosun",
-      "director": "Kamil Aydın، Emre Konuk",
-      "language": "التركية — مترجم للعربية",
-      "tags": [
-        "تصوّف",
-        "سيرة",
-        "الأناضول"
-      ],
-      "is_featured": true,
-      "episodes": [
+    "_about": "Real series their rights holders publish free on YouTube. The site plays them through YouTube's embedded player; nothing is downloaded. Since 2026-12-22 the site is «سِراج», a personal platform for the Seerah lessons of Ahmed Amer. Each episode is a lesson: number, optional part (a lesson uploaded in several videos), youtube_video_id, duration_minutes, title and en_title, optional thumbnail. `en` holds the series' English text. A series with auto_promos gets new episodes from `php artisan promos:sync`; none has it now.",
+    "series": [
         {
-          "number": 1,
-          "youtube_video_id": "fymabz10H6Y",
-          "duration_minutes": 57,
-          "arabic_subtitles": true
-        },
-        {
-          "number": 2,
-          "youtube_video_id": "OAqECw6d9Hs",
-          "duration_minutes": 46,
-          "arabic_subtitles": true
-        },
-        {
-          "number": 3,
-          "youtube_video_id": "S3OSPCRXpi8",
-          "duration_minutes": 47,
-          "arabic_subtitles": true
-        },
-        {
-          "number": 4,
-          "youtube_video_id": "wloCnOnSnpw",
-          "duration_minutes": 48,
-          "arabic_subtitles": true
-        },
-        {
-          "number": 5,
-          "youtube_video_id": "vRIN332qWn0",
-          "duration_minutes": 46,
-          "arabic_subtitles": true
-        },
-        {
-          "number": 6,
-          "youtube_video_id": "e-8Qo2vhj5g",
-          "duration_minutes": 48,
-          "arabic_subtitles": false
-        },
-        {
-          "number": 7,
-          "youtube_video_id": "Xi7vkjpYAo4",
-          "duration_minutes": 49,
-          "arabic_subtitles": true
-        },
-        {
-          "number": 8,
-          "youtube_video_id": "DRG8HLuwj9U",
-          "duration_minutes": 47,
-          "arabic_subtitles": true
-        },
-        {
-          "number": 9,
-          "youtube_video_id": "4Hub0vp9L4c",
-          "duration_minutes": 49,
-          "arabic_subtitles": true
-        },
-        {
-          "number": 10,
-          "youtube_video_id": "PMSYcrpJW8k",
-          "duration_minutes": 51,
-          "arabic_subtitles": true
-        },
-        {
-          "number": 11,
-          "youtube_video_id": "qEmvzBMhNVg",
-          "duration_minutes": 48,
-          "arabic_subtitles": true
-        },
-        {
-          "number": 12,
-          "youtube_video_id": "G3204i-VlQ4",
-          "duration_minutes": 46,
-          "arabic_subtitles": true
-        },
-        {
-          "number": 13,
-          "youtube_video_id": "AMkzxOarc1s",
-          "duration_minutes": 46,
-          "arabic_subtitles": true
-        },
-        {
-          "number": 14,
-          "youtube_video_id": "RgfuSKFDW3Y",
-          "duration_minutes": 48,
-          "arabic_subtitles": true
-        },
-        {
-          "number": 15,
-          "youtube_video_id": "ia4NfRSqwis",
-          "duration_minutes": 50,
-          "arabic_subtitles": true
-        },
-        {
-          "number": 16,
-          "youtube_video_id": "Kc3ezgXDxWw",
-          "duration_minutes": 45,
-          "arabic_subtitles": true
-        },
-        {
-          "number": 17,
-          "youtube_video_id": "R69eZkAjyb8",
-          "duration_minutes": 45,
-          "arabic_subtitles": true
-        },
-        {
-          "number": 18,
-          "youtube_video_id": "z9hPxNAZOxM",
-          "duration_minutes": 46,
-          "arabic_subtitles": true
-        },
-        {
-          "number": 19,
-          "youtube_video_id": "vRQkdolWoEY",
-          "duration_minutes": 45,
-          "arabic_subtitles": true
-        },
-        {
-          "number": 20,
-          "youtube_video_id": "ogz98aQFgkg",
-          "duration_minutes": 49,
-          "arabic_subtitles": true
-        },
-        {
-          "number": 21,
-          "youtube_video_id": "dE_yvwK3kao",
-          "duration_minutes": 45,
-          "arabic_subtitles": true
+            "title": "السيرة النبوية",
+            "source": {
+                "channel": "Ahmed Amer",
+                "url": "https://www.youtube.com/channel/UCah56qawts736uNxZA3inLQ",
+                "playlist": "https://www.youtube.com/playlist?list=PLSSxr3Rf2_X2oKwiy4UhzIdj4ACzB6dee",
+                "note": "The lecturer published the playlist on his own channel; every video is public and embeddable (checked 2026-12-22). Lesson 3 is uploaded in two parts. Lesson 14 has no maxres thumbnail."
+            },
+            "category": {
+                "slug": "seerah",
+                "name": "السيرة النبوية",
+                "en": "Seerah"
+            },
+            "description": "خمسة وعشرون درساً يروي فيها أحمد عامر سيرة النبي ﷺ، من حال العالم قبل الإسلام، مروراً بالبعثة والهجرة والغزوات، حتى وفاته ﷺ.",
+            "en": {
+                "title": "The Prophet's Seerah",
+                "description": "Twenty-five lessons in which Ahmed Amer tells the life of Prophet Muhammad ﷺ: the world before Islam, the revelation, the Hijra and the battles, up to his passing.",
+                "cast": "Ahmed Amer",
+                "language": "Arabic",
+                "tags": [
+                    "The Makkan era",
+                    "The Hijra",
+                    "The Madinan era"
+                ]
+            },
+            "poster": null,
+            "backdrop": null,
+            "year": 2021,
+            "status": "completed",
+            "cast": "أحمد عامر",
+            "director": null,
+            "language": "العربية",
+            "tags": [
+                "العهد المكي",
+                "الهجرة",
+                "العهد المدني"
+            ],
+            "is_featured": true,
+            "episodes": [
+                {
+                    "number": 1,
+                    "youtube_video_id": "LI99lWP1zac",
+                    "duration_minutes": 46,
+                    "title": "العالم قبل الإسلام",
+                    "en_title": "The World Before Islam"
+                },
+                {
+                    "number": 2,
+                    "youtube_video_id": "A6_y0HuwSQw",
+                    "duration_minutes": 46,
+                    "title": "مولد النبي ﷺ وبداية شبابه",
+                    "en_title": "The Prophet's ﷺ Birth and Early Youth"
+                },
+                {
+                    "number": 3,
+                    "part": 1,
+                    "youtube_video_id": "nqpVIANGU-o",
+                    "duration_minutes": 28,
+                    "title": "وصف النبي ﷺ وزواجه من السيدة خديجة",
+                    "en_title": "Description of the Prophet ﷺ and His Marriage to Khadijah"
+                },
+                {
+                    "number": 3,
+                    "part": 2,
+                    "youtube_video_id": "YdWK45slrqc",
+                    "duration_minutes": 25,
+                    "title": "وصف النبي ﷺ وزواجه من السيدة خديجة",
+                    "en_title": "Description of the Prophet ﷺ and His Marriage to Khadijah"
+                },
+                {
+                    "number": 4,
+                    "youtube_video_id": "6SiKw-qQ6mk",
+                    "duration_minutes": 66,
+                    "title": "نزول الوحي على النبي ﷺ والدعوة السرية بمكة",
+                    "en_title": "The First Revelation and the Secret Call in Makkah"
+                },
+                {
+                    "number": 5,
+                    "youtube_video_id": "GLvr-pYGLOs",
+                    "duration_minutes": 61,
+                    "title": "بداية الجهر بالدعوة",
+                    "en_title": "The Call Goes Public"
+                },
+                {
+                    "number": 6,
+                    "youtube_video_id": "aliwSuClQRI",
+                    "duration_minutes": 63,
+                    "title": "استضعاف المسلمين والهجرة إلى الحبشة",
+                    "en_title": "The Persecution of the Muslims and the Migration to Abyssinia"
+                },
+                {
+                    "number": 7,
+                    "youtube_video_id": "dZ1EkPuj91w",
+                    "duration_minutes": 52,
+                    "title": "إسلام عمر بن الخطاب ووفاة أبي طالب عم النبي ﷺ",
+                    "en_title": "Umar ibn al-Khattab Embraces Islam, and the Death of Abu Talib"
+                },
+                {
+                    "number": 8,
+                    "youtube_video_id": "Tl1NmCYk1G4",
+                    "duration_minutes": 54,
+                    "title": "عام الحزن ورحلة الطائف",
+                    "en_title": "The Year of Sorrow and the Journey to Ta'if"
+                },
+                {
+                    "number": 9,
+                    "youtube_video_id": "mvwhozvTKd8",
+                    "duration_minutes": 54,
+                    "title": "رحلة الإسراء والمعراج",
+                    "en_title": "The Night Journey and the Ascension"
+                },
+                {
+                    "number": 10,
+                    "youtube_video_id": "SlBo6bmtuTI",
+                    "duration_minutes": 65,
+                    "title": "الطواف على القبائل وبيعة العقبة الأولى",
+                    "en_title": "Visiting the Tribes and the First Pledge of Aqabah"
+                },
+                {
+                    "number": 11,
+                    "youtube_video_id": "GGFse7G6cAs",
+                    "duration_minutes": 67,
+                    "title": "أحداث الهجرة إلى المدينة",
+                    "en_title": "The Hijra to Madinah"
+                },
+                {
+                    "number": 12,
+                    "youtube_video_id": "3rzbyI2_cvc",
+                    "duration_minutes": 51,
+                    "title": "بداية العهد المدني وتأسيس مدينة للمسلمين",
+                    "en_title": "The Start of the Madinan Era and Founding a City for the Muslims"
+                },
+                {
+                    "number": 13,
+                    "youtube_video_id": "7spRnIahHk4",
+                    "duration_minutes": 67,
+                    "title": "مجتمع المدينة ومفهوم الجهاد",
+                    "en_title": "The Society of Madinah and the Meaning of Jihad"
+                },
+                {
+                    "number": 14,
+                    "youtube_video_id": "b7YVYhcQdfU",
+                    "duration_minutes": 66,
+                    "title": "غزوة بدر",
+                    "en_title": "The Battle of Badr",
+                    "thumbnail": "https://i.ytimg.com/vi/b7YVYhcQdfU/hqdefault.jpg"
+                },
+                {
+                    "number": 15,
+                    "youtube_video_id": "Pt2EEsFtf5Y",
+                    "duration_minutes": 49,
+                    "title": "أحداث ما بين بدر وأحد",
+                    "en_title": "Between Badr and Uhud"
+                },
+                {
+                    "number": 16,
+                    "youtube_video_id": "EWvAT3HcUic",
+                    "duration_minutes": 72,
+                    "title": "غزوة أُحُد",
+                    "en_title": "The Battle of Uhud"
+                },
+                {
+                    "number": 17,
+                    "youtube_video_id": "2XJ1102-9rg",
+                    "duration_minutes": 64,
+                    "title": "حادثة الإفك",
+                    "en_title": "The Incident of the Slander"
+                },
+                {
+                    "number": 18,
+                    "youtube_video_id": "XPql-o9tQ0s",
+                    "duration_minutes": 63,
+                    "title": "غزوة الخندق",
+                    "en_title": "The Battle of the Trench"
+                },
+                {
+                    "number": 19,
+                    "youtube_video_id": "mbsTyEaQmJY",
+                    "duration_minutes": 61,
+                    "title": "صلح الحديبية",
+                    "en_title": "The Treaty of Hudaybiyyah"
+                },
+                {
+                    "number": 20,
+                    "youtube_video_id": "3MF0xKJ2DWo",
+                    "duration_minutes": 55,
+                    "title": "غزوة خيبر",
+                    "en_title": "The Battle of Khaybar"
+                },
+                {
+                    "number": 21,
+                    "youtube_video_id": "9SX9K1csx28",
+                    "duration_minutes": 71,
+                    "title": "أحداث ما قبل فتح مكة",
+                    "en_title": "Events Before the Conquest of Makkah"
+                },
+                {
+                    "number": 22,
+                    "youtube_video_id": "TSkXmxSs-pA",
+                    "duration_minutes": 68,
+                    "title": "فتح مكة",
+                    "en_title": "The Conquest of Makkah"
+                },
+                {
+                    "number": 23,
+                    "youtube_video_id": "ySswp1_bn4A",
+                    "duration_minutes": 71,
+                    "title": "غزوة حنين وحصار الطائف",
+                    "en_title": "The Battle of Hunayn and the Siege of Ta'if"
+                },
+                {
+                    "number": 24,
+                    "youtube_video_id": "ZrcxE10HVoQ",
+                    "duration_minutes": 63,
+                    "title": "غزوة تبوك",
+                    "en_title": "The Expedition of Tabuk"
+                },
+                {
+                    "number": 25,
+                    "youtube_video_id": "k8CLspkQSEk",
+                    "duration_minutes": 61,
+                    "title": "وفاة النبي ﷺ",
+                    "en_title": "The Passing of the Prophet ﷺ"
+                }
+            ]
         }
-      ]
-    },
-    {
-      "title": "صيف جاف",
-      "source": {
-        "channel": "Kanal D",
-        "url": "https://www.youtube.com/@kanald",
-        "note": "Full episodes air on Kanal D (Tuesdays 20:00 Turkey time) and are not on YouTube; only the official promos are used. Producer: Ay Yapım."
-      },
-      "auto_promos": {
-        "playlist_id": "PLQaWKcWXUi9M",
-        "playlist": "Susuz Yaz Fragmanlar (Kanal D)",
-        "channel_id": "UCFoe1tg8MuHjRzmqXtV816A",
-        "title_pattern": "^Susuz Yaz (\\d+)\\. Bölüm (?:(\\d+)\\. )?Fragman",
-        "airs": {
-          "weekday": "tuesday",
-          "time": "20:00",
-          "timezone": "Europe/Istanbul"
-        }
-      },
-      "category": {
-        "slug": "drama",
-        "name": "دراما",
-        "en": "Drama"
-      },
-      "description": "في أضنة سبعينيات القرن الماضي، يشتعل الخلاف على الماء والأرض بين الشقيقين عثمان وحسن، ويزيده حبُّهما لبهار اشتعالاً. مقتبس عن قصة الكاتب التركي نجاتي جومالي.",
-      "en": {
-        "title": "Dry Summer",
-        "description": "In 1970s Adana, a feud over water and land flares up between the brothers Osman and Hasan, and their love for Bahar only fuels it. Based on the story by Turkish writer Necati Cumalı.",
-        "cast": "Mert Ramazan Demir, Lizge Cömert, Batuhan Bozkurt Yüzgüleç, Şebnem Bozoklu",
-        "director": "Yusuf Pirhasan, Mehmet Can Bindal",
-        "language": "Turkish — no Arabic subtitles",
-        "tags": [
-          "Adana",
-          "Brothers at odds",
-          "1970s"
-        ]
-      },
-      "poster": "https://i.ytimg.com/vi/QZrnKu_ddd8/maxres2.jpg",
-      "backdrop": "https://i.ytimg.com/vi/QZrnKu_ddd8/maxres3.jpg",
-      "year": 2026,
-      "status": "ongoing",
-      "cast": "Mert Ramazan Demir، Lizge Cömert، Batuhan Bozkurt Yüzgüleç، Şebnem Bozoklu",
-      "director": "Yusuf Pirhasan، Mehmet Can Bindal",
-      "language": "التركية — بدون ترجمة عربية",
-      "tags": [
-        "أضنة",
-        "صراع الإخوة",
-        "السبعينيات"
-      ],
-      "episodes": [
-        {
-          "number": 1,
-          "trailer_video_id": "QZrnKu_ddd8",
-          "air_date": "2026-12-01T20:00:00+03:00",
-          "duration_minutes": 131
-        },
-        {
-          "number": 2,
-          "trailer_video_id": "FXhRYBzGyE0",
-          "air_date": "2026-12-08T20:00:00+03:00"
-        },
-        {
-          "number": 3,
-          "trailer_video_id": "QqOO5FJBnuw",
-          "air_date": "2026-12-15T20:00:00+03:00"
-        },
-        {
-          "number": 4,
-          "trailer_video_id": "QS80Wgcyosc",
-          "air_date": "2026-12-22T20:00:00+03:00"
-        }
-      ]
-    }
-  ]
+    ]
 }

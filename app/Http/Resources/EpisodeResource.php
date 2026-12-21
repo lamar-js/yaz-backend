@@ -18,6 +18,7 @@ class EpisodeResource extends JsonResource
             'title' => $this->translated('title'),
             'season_number' => $this->season_number,
             'episode_number' => $this->episode_number,
+            'part' => $this->part,
             'description' => $this->translated('description'),
             'duration_minutes' => $this->duration_minutes,
             'thumbnail' => MediaUrl::from($this->thumbnail),

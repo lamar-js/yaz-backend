@@ -12,7 +12,7 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 #[Fillable([
-    'series_id', 'title', 'season_number', 'episode_number', 'youtube_video_id', 'trailer_video_id', 'air_date',
+    'series_id', 'title', 'season_number', 'episode_number', 'part', 'youtube_video_id', 'trailer_video_id', 'air_date',
     'description', 'duration_minutes', 'thumbnail', 'translations',
 ])]
 class Episode extends Model
@@ -25,6 +25,7 @@ class Episode extends Model
         return [
             'season_number' => 'integer',
             'episode_number' => 'integer',
+            'part' => 'integer',
             'duration_minutes' => 'integer',
             'air_date' => 'datetime',
             'translations' => 'array',

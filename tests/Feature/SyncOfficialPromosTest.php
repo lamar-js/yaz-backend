@@ -24,6 +24,8 @@ class SyncOfficialPromosTest extends TestCase
     {
         parent::setUp();
 
+        // «صيف جاف» left the site on 2026-12-22; its entry is kept as a fixture so the sync stays tested.
+        config(['content.official_series' => base_path('tests/Fixtures/official-series-dry-summer.json')]);
         Carbon::setTestNow('2026-12-22 20:00:00 UTC'); // episode 4 has just aired
         $this->seed(OfficialSeriesSeeder::class);
         Http::preventStrayRequests();
@@ -109,7 +111,7 @@ class SyncOfficialPromosTest extends TestCase
         $this->artisan('promos:sync')->assertSuccessful();
 
         $this->assertSame(5, $this->dramaSeries()->episodes()->count());
-        $this->assertSame(26, Episode::count());
+        $this->assertSame(5, Episode::count(), 'Nothing added anywhere else.');
     }
 
     public function test_skips_a_promo_that_cannot_be_embedded(): void

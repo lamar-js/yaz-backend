@@ -14,23 +14,20 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
 
 /**
- * The genre categories (home screen chips). All content is real (OfficialSeriesSeeder); the demo series
- * and movies that used to be seeded here are removed, together with plays, list items and
- * watch progress pointing at them, but only while their videos are still placeholders (demo-...).
+ * Clears out what the site no longer shows; all content is real and comes from OfficialSeriesSeeder.
+ * - The demo series and movies, with plays, list items and watch progress pointing at them, but only while
+ *   their videos are still placeholders (demo-...).
+ * - The Turkish series the site showed until it became «سِراج» (2026-12-22), with everything pointing at them.
+ * - The old drama genre chips, once no series or movie uses them.
  * Safe to run more than once.
  */
 class ContentSeeder extends Seeder
 {
-    /** Genre chips, in the order the home screen shows them. */
-    private const CATEGORIES = [
-        'drama' => ['دراما', 'Drama'],
-        'romance' => ['رومانسي', 'Romance'],
-        'history' => ['تاريخي', 'Historical'],
-        'family-drama' => ['عائلي', 'Family'],
-        'thriller-crime' => ['تشويق وجريمة', 'Crime & Thriller'],
-        'comedy' => ['كوميديا', 'Comedy'],
-        'action' => ['أكشن', 'Action'],
-    ];
+    /** The genre chips seeded until 2026-12-22. */
+    private const RETIRED_GENRES = ['drama', 'romance', 'history', 'family-drama', 'thriller-crime', 'comedy', 'action'];
+
+    /** Real Turkish series shown until 2026-12-22. */
+    private const RETIRED_OFFICIAL_SERIES = ['يونس أمره: رحلة الصوفي', 'صيف جاف'];
 
     /** Demo series (removed 2026-12-22) and older demo titles; removed only while their videos are placeholders. */
     private const RETIRED_SERIES = [
@@ -48,11 +45,24 @@ class ContentSeeder extends Seeder
     {
         DB::transaction(function () {
             $this->removeRetiredDemoRows();
+            $this->removeRetiredOfficialSeries();
 
-            foreach (array_keys(self::CATEGORIES) as $index => $slug) {
-                [$arabic, $english] = self::CATEGORIES[$slug];
-                Category::updateOrCreate(['slug' => $slug], ['name' => $arabic, 'translations' => ['en' => ['name' => $english]], 'position' => $index + 1]);
+            Category::whereIn('slug', self::RETIRED_GENRES)->whereDoesntHave('series')->whereDoesntHave('movies')->delete();
+        });
+    }
+
+    private function removeRetiredOfficialSeries(): void
+    {
+        Series::whereIn('title', self::RETIRED_OFFICIAL_SERIES)->get()->each(function (Series $series) {
+            $ids = Episode::where('series_id', $series->id)->pluck('id');
+
+            foreach (['episode' => $ids, 'series' => [$series->id]] as $type => $keys) {
+                Play::where('playable_type', $type)->whereIn('playable_id', $keys)->delete();
+                WatchProgress::where('watchable_type', $type)->whereIn('watchable_id', $keys)->delete();
+                ListItem::where('listable_type', $type)->whereIn('listable_id', $keys)->delete();
             }
+            Episode::whereIn('id', $ids)->delete();
+            $series->delete();
         });
     }
 

@@ -45,13 +45,13 @@ class AppServiceProvider extends ServiceProvider
             $minutes = config('auth.passwords.'.config('auth.defaults.passwords').'.expire', 60);
 
             return (new MailMessage)
-                ->subject(__('إعادة تعيين كلمة المرور — ياز'))
+                ->subject(__('إعادة تعيين كلمة المرور — سِراج'))
                 ->greeting(__('مرحباً،'))
-                ->line(__('وصلنا طلب لإعادة تعيين كلمة المرور لحسابك في ياز.'))
+                ->line(__('وصلنا طلب لإعادة تعيين كلمة المرور لحسابك في سِراج.'))
                 ->action(__('تعيين كلمة مرور جديدة'), self::resetPasswordUrl($user, $token))
                 ->line(__('ينتهي هذا الرابط خلال :minutes دقيقة.', ['minutes' => $minutes]))
                 ->line(__('إن لم تطلب ذلك، فتجاهل هذه الرسالة ولن يتغير شيء.'))
-                ->salutation(__('فريق ياز'));
+                ->salutation(__('فريق سِراج'));
         });
     }
 

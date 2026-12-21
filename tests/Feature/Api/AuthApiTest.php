@@ -11,7 +11,7 @@ use Illuminate\Support\Facades\Password;
 use Tests\TestCase;
 
 /**
- * Sign-up, sign-in and password reset for the Yaz web app, which signs in with Sanctum's
+ * Sign-up, sign-in and password reset for the Siraj web app, which signs in with Sanctum's
  * cookie-based session (no tokens in the browser).
  */
 class AuthApiTest extends TestCase
@@ -140,7 +140,8 @@ class AuthApiTest extends TestCase
         Notification::assertSentToTimes($user, ResetPassword::class, 1);
         Notification::assertSentTo($user, ResetPassword::class, function (ResetPassword $notification) use ($user) {
             $mail = $notification->toMail($user);
-            $this->assertSame('إعادة تعيين كلمة المرور — ياز', $mail->subject);
+            $this->assertSame('إعادة تعيين كلمة المرور — سِراج', $mail->subject);
+            $this->assertSame('فريق سِراج', $mail->salutation);
             $this->assertStringStartsWith('http://localhost:5174/reset-password?token=', $mail->actionUrl);
             $this->assertStringContainsString('email=layla%40example.com', $mail->actionUrl);
 

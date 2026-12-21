@@ -148,7 +148,7 @@ class SeriesApiTest extends TestCase
         // An episode that has not aired yet is not "new".
         Episode::factory()->for($quiet)->create(['air_date' => now()->addDay()]);
         $empty = Series::factory()->create();
-        // Out this week, but only its promo is on Yaz (the full episode airs on TV): nothing new to watch.
+        // Out this week, but only its promo is on the site (the full episode airs on TV): nothing new to watch.
         $promoOnly = Series::factory()->create();
         Episode::factory()->for($promoOnly)->create(['air_date' => now()->subDay(), 'youtube_video_id' => null]);
 
