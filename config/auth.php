@@ -15,6 +15,13 @@ return [
     |
     */
 
+    /*
+    | A personal site closes sign-ups once its owner has an account: with REGISTRATION_OPEN=false
+    | only the very first account can still be created.
+    */
+
+    'registration_open' => (bool) env('REGISTRATION_OPEN', true),
+
     'defaults' => [
         'guard' => env('AUTH_GUARD', 'web'),
         'passwords' => env('AUTH_PASSWORD_BROKER', 'users'),

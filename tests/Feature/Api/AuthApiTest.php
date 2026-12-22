@@ -51,6 +51,30 @@ class AuthApiTest extends TestCase
         $this->assertTrue(Hash::check('secret123', $user->password));
     }
 
+    public function test_registration_can_be_closed_once_an_account_exists(): void
+    {
+        config(['auth.registration_open' => false]);
+        User::factory()->create();
+
+        $this->postJson('/api/register', $this->registration())
+            ->assertForbidden()
+            ->assertJsonPath('message', 'إنشاء الحسابات مقفل في هذا الموقع.');
+
+        $this->assertGuest();
+        $this->assertSame(1, User::count());
+        $this->withHeader('Accept-Language', 'en')->postJson('/api/register', $this->registration())
+            ->assertJsonPath('message', 'Sign-ups are closed on this site.');
+    }
+
+    public function test_the_first_account_can_sign_up_while_registration_is_closed(): void
+    {
+        config(['auth.registration_open' => false]);
+
+        $this->postJson('/api/register', $this->registration())->assertCreated();
+
+        $this->assertAuthenticated();
+    }
+
     public function test_registration_rules(): void
     {
         User::factory()->create(['email' => 'taken@example.com']);

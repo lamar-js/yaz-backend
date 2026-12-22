@@ -17,6 +17,8 @@ class RegisteredUserController extends Controller
      */
     public function store(RegisterRequest $request): JsonResponse
     {
+        abort_if(! config('auth.registration_open') && User::query()->exists(), 403, __('إنشاء الحسابات مقفل في هذا الموقع.'));
+
         $user = User::create($request->safe()->only(['name', 'email', 'password']));
 
         event(new Registered($user));
