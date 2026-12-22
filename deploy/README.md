@@ -2,11 +2,15 @@
 
 ## Free: from the Mac, through Tailscale Funnel (in use)
 
-`deploy/mac-live.sh <host>` keeps a live copy next to the repos (`siraj-live/`: a backend clone with
-its own production `.env` and `siraj_live` database, plus the built web app). Two local servers run it:
+`deploy/mac-live.sh <host>` keeps a live copy in `~/siraj-live` (a backend clone with its own
+production `.env` and `siraj_live` database, plus the built web app). It lives outside `~/Documents`
+because macOS keeps login items out of that folder. Two login items in `~/Library/LaunchAgents`
+run it, start with the Mac, and restart after a crash (logs in `~/siraj-live/logs`):
 
-- API: `php artisan serve --host=127.0.0.1 --port=8100` in `siraj-live/backend`
-- Web app: `php -S 127.0.0.1:4180 -t dist router.php` in `siraj-live/web`
+- `com.siraj.api`: `php artisan serve --host=127.0.0.1 --port=8100` in `~/siraj-live/backend`
+- `com.siraj.web`: `php -S 127.0.0.1:4180 -t dist router.php` in `~/siraj-live/web`
+
+Restart one by hand: `launchctl kickstart -k gui/$(id -u)/com.siraj.api`.
 
 Tailscale Funnel publishes them on one HTTPS address (`/` → 4180, `/api` and `/sanctum` → 8100):
 
@@ -14,7 +18,7 @@ Tailscale Funnel publishes them on one HTTPS address (`/` → 4180, `/api` and `
     tailscale funnel --bg --set-path=/api http://127.0.0.1:8100/api
     tailscale funnel --bg --set-path=/sanctum http://127.0.0.1:8100/sanctum
 
-The site is up only while the Mac is awake. To update it: push both repos, then run `deploy/mac-live.sh <host>`.
+The site is up while the Mac is awake; it needs neither Claude nor a terminal. To update it: push both repos, then run `deploy/mac-live.sh <host>`.
 
 ## Paid: Amazon Lightsail
 

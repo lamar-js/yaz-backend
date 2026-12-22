@@ -2,7 +2,8 @@
 # Runs Siraj from this Mac, opened to the internet by Tailscale Funnel (free; the Mac must be awake).
 # Usage, from the Mac:  deploy/mac-live.sh <host>      e.g. siraj.tail1234.ts.net
 #
-# Puts what is on GitHub main into $LIVE_DIR (default: siraj-live next to the repos):
+# Puts what is on GitHub main into $LIVE_DIR (default: ~/siraj-live; outside ~/Documents, which macOS
+# keeps from the login items that run the servers):
 #   backend/  a clone of the backend with its own production .env and database (siraj_live)
 #   web/      the built web app and the router that serves it
 # The development copies and their database are left alone. Safe to run again: it updates.
@@ -11,7 +12,7 @@ set -euo pipefail
 host=${1:?usage: mac-live.sh <host>}
 backend=$(cd "$(dirname "$0")/.." && pwd)
 frontend=${FRONTEND_DIR:-$backend/../yaz-frontend}
-live=${LIVE_DIR:-$backend/../siraj-live}
+live=${LIVE_DIR:-$HOME/siraj-live}
 repo=https://github.com/lamar-js/yaz-backend.git
 
 # Only pushed code goes live, so the site and GitHub always agree.
@@ -82,7 +83,7 @@ php artisan optimize --no-interaction
 rsync -a --delete "$frontend/dist/" "$live/web/dist/"
 cp "$backend/deploy/spa-router.php" "$live/web/router.php"
 
-# Restart the two servers when they run as login items (see README).
+# Restart the two servers, which run as login items (see README).
 for agent in com.siraj.api com.siraj.web; do
   launchctl print "gui/$(id -u)/$agent" >/dev/null 2>&1 && launchctl kickstart -k "gui/$(id -u)/$agent"
 done
